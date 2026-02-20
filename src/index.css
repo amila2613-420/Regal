@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gold-500: #d4af37;
+  --color-gold-600: #b4941f;
+  --color-dark-bg: #0a0a0a;
+  --color-dark-surface: #121212;
+}
+
+@layer base {
+  body {
+    @apply bg-dark-bg text-stone-200 font-sans antialiased;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif tracking-tight text-white;
+  }
+}
+
+/* Custom scrollbar for a premium feel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-dark-bg;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-stone-800 rounded-full;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-gold-600;
+}
